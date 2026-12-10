@@ -1,0 +1,11 @@
+login OK user=an
+login FAILED user=admin
+login FAILED user=admin
+login OK user=binh
+login FAILED user=root
+login FAILED user=admin
+login FAILED user=root
+login FAILED user=root
+login FAILED user=user
+login OK user=ngoc
+login FAILED admin
