@@ -8,9 +8,6 @@ python "Learning with Claude.py" sample_log.txt
 ## Example output
 admin -> 3 failed attempts <-- Suspicious
 
-## Limitations
-- Only supports the format "login FAILED user=<name>"
-
 ## What I learned
 - Used lists, dictionaries and functions to organize code.
 - Used try/except so the program does not crash on a missing file.
